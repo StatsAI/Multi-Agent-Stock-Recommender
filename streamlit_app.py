@@ -209,7 +209,7 @@ class AgentState(TypedDict):
 
 # --- 4. ASYNC AGENT NODES ---
 #llm = ChatOpenAI(model="gpt-5", temperature=0)
-llm = ChatOpenAI(model="gpt-6.2-sol")
+llm = ChatOpenAI(model="gpt-6.1-sol")     # best model with free tokens
 
 async def fundamental_node(state: AgentState):
     prompt = f"Act as a Fundamental Analyst for {state['ticker']}. Data context: {state['data_summary']}. Analyze long-term health. Position with Confidence Score (0-100%)."
